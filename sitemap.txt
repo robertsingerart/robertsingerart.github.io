@@ -1,0 +1,9 @@
+/
+/works.html
+/writings.html
+/about.html
+/contact.html
+/writings/reductio-ad-absurdum.html
+/writings/exordium.html
+/writings/sx2133.html
+/writings/big-hat-no-cattle.html

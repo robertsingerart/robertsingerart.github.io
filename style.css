@@ -29,7 +29,7 @@ section{padding:48px 0}
 .news li:first-child{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:28px}
 .cell{margin:0;cursor:pointer}
-.cell img{width:100%;height:auto;display:block;object-fit:cover;transition:transform .35s ease}
+.cell img,.cell video{width:100%;height:auto;display:block;object-fit:cover;transition:transform .35s ease}
 .cell:hover img{transform:translateY(-4px)}
 .cell figcaption{margin-top:9px;font-size:15px}
 .cell .t{display:block;font-family:"Archivo",sans-serif;font-size:13px;letter-spacing:.06em}

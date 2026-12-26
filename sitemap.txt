@@ -8,3 +8,5 @@
 /writings/sx2133.html
 /writings/big-hat-no-cattle.html
 https://robertsingerart.github.io/archive.html
+/writings/instauration.html
+/writings/unspirited.html
